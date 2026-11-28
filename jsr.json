@@ -1,0 +1,6 @@
+{
+  "name": "@rockyyang/client-web-algos",
+  "version": "0.1.7",
+  "license": "MIT",
+  "exports": "./mod.ts"
+}
