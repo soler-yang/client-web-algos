@@ -1,0 +1,16 @@
+{
+  "name": "rockyyang/client-web-algos",
+  "description": "Zero-upload client-side deterministic algorithms powering eight browser studios and daily web puzzle engines.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://playcolorbynumber.com/",
+  "authors": [
+    {
+      "name": "Rocky Yang",
+      "homepage": "https://github.com/soler-yang"
+    }
+  ],
+  "require": {
+    "php": ">=8.0"
+  }
+}
