@@ -1,0 +1,6 @@
+site_name: Client-Side Web Algorithms & Zero-Upload Browser Tools
+site_description: Architecture documentation and benchmarks for eight zero-upload client-side browser studios and web puzzle engines.
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
